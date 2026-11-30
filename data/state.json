@@ -670,7 +670,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 112,
+   "_miss": 113,
    "_pend": null,
    "_annule": false
   },
@@ -754,7 +754,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 64,
+   "_miss": 65,
    "_pend": null,
    "_annule": false
   },
@@ -2160,7 +2160,7 @@
    "diffuseur": "Handball TV",
    "statut": "annulé",
    "provisoire": false,
-   "_miss": 66,
+   "_miss": 67,
    "_pend": null,
    "_annule": true
   },
@@ -2232,7 +2232,7 @@
    "diffuseur": "Handball TV",
    "statut": "annulé",
    "provisoire": false,
-   "_miss": 66,
+   "_miss": 67,
    "_pend": null,
    "_annule": true
   },
@@ -2316,7 +2316,7 @@
    "diffuseur": "Handball TV",
    "statut": "annulé",
    "provisoire": false,
-   "_miss": 66,
+   "_miss": 67,
    "_pend": null,
    "_annule": true
   },
@@ -2563,10 +2563,10 @@
   "pl/j15/sarrebourg/pau-billere": {
    "id": "pl/j15/sarrebourg/pau-billere",
    "journee": "J15",
-   "match": "SARREBOURG – PAU BILLÈRE",
+   "match": "Sarrebourg – Pau Billere",
    "horaire": "sam. 30 janv. 18h00",
    "diffuseur": "Handball TV",
-   "statut": "",
+   "statut": "reporté",
    "provisoire": false,
    "_miss": 0,
    "_pend": null,
@@ -2580,7 +2580,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 65,
+   "_miss": 66,
    "_pend": null,
    "_annule": false
   },
@@ -2592,7 +2592,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 65,
+   "_miss": 66,
    "_pend": null,
    "_annule": false
   },
@@ -2604,7 +2604,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 65,
+   "_miss": 66,
    "_pend": null,
    "_annule": false
   },
@@ -2616,7 +2616,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 65,
+   "_miss": 66,
    "_pend": null,
    "_annule": false
   },
@@ -2628,7 +2628,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 65,
+   "_miss": 66,
    "_pend": null,
    "_annule": false
   },
@@ -2640,7 +2640,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 65,
+   "_miss": 66,
    "_pend": null,
    "_annule": false
   },
@@ -2652,7 +2652,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 65,
+   "_miss": 66,
    "_pend": null,
    "_annule": false
   },
@@ -2664,7 +2664,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 65,
+   "_miss": 66,
    "_pend": null,
    "_annule": false
   },
@@ -2676,7 +2676,91 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 65,
+   "_miss": 66,
+   "_pend": null,
+   "_annule": false
+  },
+  "pl/j16/cherbourg/creteil": {
+   "id": "pl/j16/cherbourg/creteil",
+   "journee": "J16",
+   "match": "CHERBOURG – CRÉTEIL",
+   "horaire": "mar. 22 déc. 20h00",
+   "diffuseur": "Handball TV",
+   "statut": "",
+   "provisoire": false,
+   "_miss": 0,
+   "_pend": null,
+   "_annule": false
+  },
+  "pl/j16/istres/dijon": {
+   "id": "pl/j16/istres/dijon",
+   "journee": "J16",
+   "match": "ISTRES – DIJON",
+   "horaire": "mar. 22 déc. 20h00",
+   "diffuseur": "Handball TV",
+   "statut": "",
+   "provisoire": false,
+   "_miss": 0,
+   "_pend": null,
+   "_annule": false
+  },
+  "pl/j16/besancon/sarrebourg": {
+   "id": "pl/j16/besancon/sarrebourg",
+   "journee": "J16",
+   "match": "BESANÇON – SARREBOURG",
+   "horaire": "mar. 22 déc. 20h30",
+   "diffuseur": "Handball TV",
+   "statut": "",
+   "provisoire": false,
+   "_miss": 0,
+   "_pend": null,
+   "_annule": false
+  },
+  "pl/j16/cournon/ivry": {
+   "id": "pl/j16/cournon/ivry",
+   "journee": "J16",
+   "match": "COURNON – IVRY",
+   "horaire": "mar. 22 déc. 20h30",
+   "diffuseur": "Handball TV",
+   "statut": "",
+   "provisoire": false,
+   "_miss": 0,
+   "_pend": null,
+   "_annule": false
+  },
+  "pl/j16/pontault/massy": {
+   "id": "pl/j16/pontault/massy",
+   "journee": "J16",
+   "match": "PONTAULT – MASSY",
+   "horaire": "mar. 22 déc. 20h30",
+   "diffuseur": "Handball TV",
+   "statut": "",
+   "provisoire": false,
+   "_miss": 0,
+   "_pend": null,
+   "_annule": false
+  },
+  "pl/j16/valence/elite-val-d-oise": {
+   "id": "pl/j16/valence/elite-val-d-oise",
+   "journee": "J16",
+   "match": "VALENCE – ELITE VAL D OISE",
+   "horaire": "mar. 22 déc. 20h30",
+   "diffuseur": "Handball TV + beIN SPORTS",
+   "statut": "",
+   "provisoire": false,
+   "_miss": 0,
+   "_pend": null,
+   "_annule": false
+  },
+  "pl/j16/pau-billere/frontignan": {
+   "id": "pl/j16/pau-billere/frontignan",
+   "journee": "J16",
+   "match": "PAU BILLÈRE – FRONTIGNAN",
+   "horaire": "mer. 23 déc. 20h30",
+   "diffuseur": "Handball TV",
+   "statut": "",
+   "provisoire": false,
+   "_miss": 0,
    "_pend": null,
    "_annule": false
   }
@@ -3256,7 +3340,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 91,
+   "_miss": 92,
    "_pend": null,
    "_annule": false
   },
@@ -3268,7 +3352,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 91,
+   "_miss": 92,
    "_pend": null,
    "_annule": false
   },
@@ -3280,7 +3364,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 91,
+   "_miss": 92,
    "_pend": null,
    "_annule": false
   },
@@ -3292,7 +3376,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 91,
+   "_miss": 92,
    "_pend": null,
    "_annule": false
   },
@@ -3304,7 +3388,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 91,
+   "_miss": 92,
    "_pend": null,
    "_annule": false
   },
