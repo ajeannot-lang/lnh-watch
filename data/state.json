@@ -662,18 +662,6 @@
    "_pend": null,
    "_annule": false
   },
-  "dsl/j12/saran/caen": {
-   "id": "dsl/j12/saran/caen",
-   "journee": "J12",
-   "match": "SARAN – CAEN",
-   "horaire": "dim. 29 nov. 17h00",
-   "diffuseur": "Handball TV",
-   "statut": "",
-   "provisoire": false,
-   "_miss": 113,
-   "_pend": null,
-   "_annule": false
-  },
   "dsl/j15/saint-raphael/montpellier": {
    "id": "dsl/j15/saint-raphael/montpellier",
    "journee": "J15",
@@ -754,7 +742,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 65,
+   "_miss": 66,
    "_pend": null,
    "_annule": false
   },
@@ -2160,7 +2148,7 @@
    "diffuseur": "Handball TV",
    "statut": "annulé",
    "provisoire": false,
-   "_miss": 67,
+   "_miss": 68,
    "_pend": null,
    "_annule": true
   },
@@ -2232,7 +2220,7 @@
    "diffuseur": "Handball TV",
    "statut": "annulé",
    "provisoire": false,
-   "_miss": 67,
+   "_miss": 68,
    "_pend": null,
    "_annule": true
   },
@@ -2316,7 +2304,7 @@
    "diffuseur": "Handball TV",
    "statut": "annulé",
    "provisoire": false,
-   "_miss": 67,
+   "_miss": 68,
    "_pend": null,
    "_annule": true
   },
@@ -2580,7 +2568,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 66,
+   "_miss": 67,
    "_pend": null,
    "_annule": false
   },
@@ -2592,7 +2580,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 66,
+   "_miss": 67,
    "_pend": null,
    "_annule": false
   },
@@ -2604,7 +2592,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 66,
+   "_miss": 67,
    "_pend": null,
    "_annule": false
   },
@@ -2616,7 +2604,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 66,
+   "_miss": 67,
    "_pend": null,
    "_annule": false
   },
@@ -2628,7 +2616,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 66,
+   "_miss": 67,
    "_pend": null,
    "_annule": false
   },
@@ -2640,7 +2628,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 66,
+   "_miss": 67,
    "_pend": null,
    "_annule": false
   },
@@ -2652,7 +2640,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 66,
+   "_miss": 67,
    "_pend": null,
    "_annule": false
   },
@@ -2664,7 +2652,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 66,
+   "_miss": 67,
    "_pend": null,
    "_annule": false
   },
@@ -2676,7 +2664,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 66,
+   "_miss": 67,
    "_pend": null,
    "_annule": false
   },
@@ -3340,7 +3328,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 92,
+   "_miss": 93,
    "_pend": null,
    "_annule": false
   },
@@ -3352,7 +3340,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 92,
+   "_miss": 93,
    "_pend": null,
    "_annule": false
   },
@@ -3364,7 +3352,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 92,
+   "_miss": 93,
    "_pend": null,
    "_annule": false
   },
@@ -3376,7 +3364,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 92,
+   "_miss": 93,
    "_pend": null,
    "_annule": false
   },
@@ -3388,7 +3376,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 92,
+   "_miss": 93,
    "_pend": null,
    "_annule": false
   },
