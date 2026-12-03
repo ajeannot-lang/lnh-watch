@@ -742,7 +742,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 67,
+   "_miss": 68,
    "_pend": null,
    "_annule": false
   },
@@ -2148,7 +2148,7 @@
    "diffuseur": "Handball TV",
    "statut": "annulé",
    "provisoire": false,
-   "_miss": 69,
+   "_miss": 70,
    "_pend": null,
    "_annule": true
   },
@@ -2220,7 +2220,7 @@
    "diffuseur": "Handball TV",
    "statut": "annulé",
    "provisoire": false,
-   "_miss": 69,
+   "_miss": 70,
    "_pend": null,
    "_annule": true
   },
@@ -2304,7 +2304,7 @@
    "diffuseur": "Handball TV",
    "statut": "annulé",
    "provisoire": false,
-   "_miss": 69,
+   "_miss": 70,
    "_pend": null,
    "_annule": true
   },
@@ -2568,7 +2568,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 68,
+   "_miss": 69,
    "_pend": null,
    "_annule": false
   },
@@ -2580,7 +2580,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 68,
+   "_miss": 69,
    "_pend": null,
    "_annule": false
   },
@@ -2592,7 +2592,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 68,
+   "_miss": 69,
    "_pend": null,
    "_annule": false
   },
@@ -2604,7 +2604,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 68,
+   "_miss": 69,
    "_pend": null,
    "_annule": false
   },
@@ -2616,7 +2616,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 68,
+   "_miss": 69,
    "_pend": null,
    "_annule": false
   },
@@ -2628,7 +2628,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 68,
+   "_miss": 69,
    "_pend": null,
    "_annule": false
   },
@@ -2640,7 +2640,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 68,
+   "_miss": 69,
    "_pend": null,
    "_annule": false
   },
@@ -2652,7 +2652,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 68,
+   "_miss": 69,
    "_pend": null,
    "_annule": false
   },
@@ -2664,7 +2664,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 68,
+   "_miss": 69,
    "_pend": null,
    "_annule": false
   },
@@ -3328,7 +3328,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 94,
+   "_miss": 95,
    "_pend": null,
    "_annule": false
   },
@@ -3340,7 +3340,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 94,
+   "_miss": 95,
    "_pend": null,
    "_annule": false
   },
@@ -3352,7 +3352,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 94,
+   "_miss": 95,
    "_pend": null,
    "_annule": false
   },
@@ -3364,7 +3364,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 94,
+   "_miss": 95,
    "_pend": null,
    "_annule": false
   },
@@ -3376,7 +3376,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 94,
+   "_miss": 95,
    "_pend": null,
    "_annule": false
   },
@@ -3479,7 +3479,7 @@
   "ehfcl/mr-j3/veszprem/melsungen": {
    "id": "ehfcl/mr-j3/veszprem/melsungen",
    "journee": "Mr j3",
-   "match": "VESZPREM – MELSUNGEN",
+   "match": "Veszprem – Melsungen",
    "horaire": "mer. 2 déc. 18h45",
    "diffuseur": "Handball TV",
    "statut": "",
@@ -3491,7 +3491,7 @@
   "ehfcl/mr-j3/aalborg/plock": {
    "id": "ehfcl/mr-j3/aalborg/plock",
    "journee": "Mr j3",
-   "match": "AALBORG – PLOCK",
+   "match": "Aalborg – Plock",
    "horaire": "mer. 2 déc. 20h45",
    "diffuseur": "Handball TV",
    "statut": "",
@@ -3685,7 +3685,7 @@
   "eurehf/j06/chambery/ljubu-ki": {
    "id": "eurehf/j06/chambery/ljubu-ki",
    "journee": "J06",
-   "match": "CHAMBÉRY – LJUBUŠKI",
+   "match": "Chambery – Ljubu Ki",
    "horaire": "mar. 1 déc. 18h45",
    "diffuseur": "Handball TV",
    "statut": "",
@@ -3697,7 +3697,7 @@
   "eurehf/j06/elverum/saint-raphael": {
    "id": "eurehf/j06/elverum/saint-raphael",
    "journee": "J06",
-   "match": "ELVERUM – SAINT-RAPHAËL",
+   "match": "Elverum – Saint Raphael",
    "horaire": "mar. 1 déc. 18h45",
    "diffuseur": "Handball TV",
    "statut": "",
@@ -3709,7 +3709,7 @@
   "eurehf/j06/limoges/hafnarfjor-ur": {
    "id": "eurehf/j06/limoges/hafnarfjor-ur",
    "journee": "J06",
-   "match": "LIMOGES – HAFNARFJÖRÐUR",
+   "match": "Limoges – Hafnarfjor Ur",
    "horaire": "mar. 1 déc. 20h45",
    "diffuseur": "Handball TV",
    "statut": "",
