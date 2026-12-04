@@ -742,7 +742,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 68,
+   "_miss": 69,
    "_pend": null,
    "_annule": false
   },
@@ -773,7 +773,7 @@
   "dsl/j13/cesson-rennes/saran": {
    "id": "dsl/j13/cesson-rennes/saran",
    "journee": "J13",
-   "match": "CESSON-RENNES – SARAN",
+   "match": "Cesson Rennes – Saran",
    "horaire": "jeu. 3 déc. 20h30",
    "diffuseur": "Handball TV",
    "statut": "",
@@ -785,7 +785,7 @@
   "dsl/j13/toulouse/dunkerque": {
    "id": "dsl/j13/toulouse/dunkerque",
    "journee": "J13",
-   "match": "TOULOUSE – DUNKERQUE",
+   "match": "Toulouse – Dunkerque",
    "horaire": "jeu. 3 déc. 20h30",
    "diffuseur": "Handball TV",
    "statut": "",
@@ -2148,7 +2148,7 @@
    "diffuseur": "Handball TV",
    "statut": "annulé",
    "provisoire": false,
-   "_miss": 70,
+   "_miss": 71,
    "_pend": null,
    "_annule": true
   },
@@ -2220,7 +2220,7 @@
    "diffuseur": "Handball TV",
    "statut": "annulé",
    "provisoire": false,
-   "_miss": 70,
+   "_miss": 71,
    "_pend": null,
    "_annule": true
   },
@@ -2304,7 +2304,7 @@
    "diffuseur": "Handball TV",
    "statut": "annulé",
    "provisoire": false,
-   "_miss": 70,
+   "_miss": 71,
    "_pend": null,
    "_annule": true
   },
@@ -2568,7 +2568,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 69,
+   "_miss": 70,
    "_pend": null,
    "_annule": false
   },
@@ -2580,7 +2580,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 69,
+   "_miss": 70,
    "_pend": null,
    "_annule": false
   },
@@ -2592,7 +2592,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 69,
+   "_miss": 70,
    "_pend": null,
    "_annule": false
   },
@@ -2604,7 +2604,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 69,
+   "_miss": 70,
    "_pend": null,
    "_annule": false
   },
@@ -2616,7 +2616,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 69,
+   "_miss": 70,
    "_pend": null,
    "_annule": false
   },
@@ -2628,7 +2628,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 69,
+   "_miss": 70,
    "_pend": null,
    "_annule": false
   },
@@ -2640,7 +2640,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 69,
+   "_miss": 70,
    "_pend": null,
    "_annule": false
   },
@@ -2652,7 +2652,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 69,
+   "_miss": 70,
    "_pend": null,
    "_annule": false
   },
@@ -2664,7 +2664,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 69,
+   "_miss": 70,
    "_pend": null,
    "_annule": false
   },
@@ -3328,7 +3328,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 95,
+   "_miss": 96,
    "_pend": null,
    "_annule": false
   },
@@ -3340,7 +3340,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 95,
+   "_miss": 96,
    "_pend": null,
    "_annule": false
   },
@@ -3352,7 +3352,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 95,
+   "_miss": 96,
    "_pend": null,
    "_annule": false
   },
@@ -3364,7 +3364,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 95,
+   "_miss": 96,
    "_pend": null,
    "_annule": false
   },
@@ -3376,7 +3376,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 95,
+   "_miss": 96,
    "_pend": null,
    "_annule": false
   },
@@ -3503,7 +3503,7 @@
   "ehfcl/mr-j3/sporting-lisbonne/barcelone": {
    "id": "ehfcl/mr-j3/sporting-lisbonne/barcelone",
    "journee": "Mr j3",
-   "match": "SPORTING LISBONNE – BARCELONE",
+   "match": "Sporting Lisbonne – Barcelone",
    "horaire": "jeu. 3 déc. 20h45",
    "diffuseur": "Handball TV + beIN SPORTS",
    "statut": "",
