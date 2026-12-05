@@ -742,7 +742,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 70,
+   "_miss": 71,
    "_pend": null,
    "_annule": false
   },
@@ -797,7 +797,7 @@
   "dsl/j13/caen/chambery": {
    "id": "dsl/j13/caen/chambery",
    "journee": "J13",
-   "match": "CAEN – CHAMBÉRY",
+   "match": "Caen – Chambery",
    "horaire": "ven. 4 déc. 20h30",
    "diffuseur": "Handball TV",
    "statut": "",
@@ -809,7 +809,7 @@
   "dsl/j13/chartres/nantes": {
    "id": "dsl/j13/chartres/nantes",
    "journee": "J13",
-   "match": "CHARTRES – NANTES",
+   "match": "Chartres – Nantes",
    "horaire": "ven. 4 déc. 20h00",
    "diffuseur": "Handball TV",
    "statut": "",
@@ -2095,7 +2095,7 @@
   "pl/j13/istres/creteil": {
    "id": "pl/j13/istres/creteil",
    "journee": "J13",
-   "match": "ISTRES – CRÉTEIL",
+   "match": "Istres – Creteil",
    "horaire": "ven. 4 déc. 20h00",
    "diffuseur": "Handball TV",
    "statut": "",
@@ -2107,7 +2107,7 @@
   "pl/j13/valence/saintes": {
    "id": "pl/j13/valence/saintes",
    "journee": "J13",
-   "match": "VALENCE – SAINTES",
+   "match": "Valence – Saintes",
    "horaire": "ven. 4 déc. 20h30",
    "diffuseur": "Handball TV + beIN SPORTS",
    "statut": "",
@@ -2119,7 +2119,7 @@
   "pl/j13/cherbourg/besancon": {
    "id": "pl/j13/cherbourg/besancon",
    "journee": "J13",
-   "match": "CHERBOURG – BESANÇON",
+   "match": "Cherbourg – Besancon",
    "horaire": "ven. 4 déc. 20h30",
    "diffuseur": "Handball TV",
    "statut": "",
@@ -2131,7 +2131,7 @@
   "pl/j13/cournon/massy": {
    "id": "pl/j13/cournon/massy",
    "journee": "J13",
-   "match": "COURNON – MASSY",
+   "match": "Cournon – Massy",
    "horaire": "ven. 4 déc. 20h30",
    "diffuseur": "Handball TV",
    "statut": "",
@@ -2148,14 +2148,14 @@
    "diffuseur": "Handball TV",
    "statut": "annulé",
    "provisoire": false,
-   "_miss": 72,
+   "_miss": 73,
    "_pend": null,
    "_annule": true
   },
   "pl/j13/elite-val-d-oise/pau-billere": {
    "id": "pl/j13/elite-val-d-oise/pau-billere",
    "journee": "J13",
-   "match": "ELITE VAL D OISE – PAU BILLÈRE",
+   "match": "Elite Val D Oise – Pau Billere",
    "horaire": "ven. 4 déc. 20h30",
    "diffuseur": "Handball TV",
    "statut": "",
@@ -2167,7 +2167,7 @@
   "pl/j13/frontignan/sarrebourg": {
    "id": "pl/j13/frontignan/sarrebourg",
    "journee": "J13",
-   "match": "FRONTIGNAN – SARREBOURG",
+   "match": "Frontignan – Sarrebourg",
    "horaire": "ven. 4 déc. 20h30",
    "diffuseur": "Handball TV",
    "statut": "",
@@ -2220,7 +2220,7 @@
    "diffuseur": "Handball TV",
    "statut": "annulé",
    "provisoire": false,
-   "_miss": 72,
+   "_miss": 73,
    "_pend": null,
    "_annule": true
   },
@@ -2304,7 +2304,7 @@
    "diffuseur": "Handball TV",
    "statut": "annulé",
    "provisoire": false,
-   "_miss": 72,
+   "_miss": 73,
    "_pend": null,
    "_annule": true
   },
@@ -2527,7 +2527,7 @@
   "pl/j13/ivry/pontault": {
    "id": "pl/j13/ivry/pontault",
    "journee": "J13",
-   "match": "IVRY – PONTAULT",
+   "match": "Ivry – Pontault",
    "horaire": "ven. 4 déc. 20h30",
    "diffuseur": "Handball TV",
    "statut": "",
@@ -2568,7 +2568,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 71,
+   "_miss": 72,
    "_pend": null,
    "_annule": false
   },
@@ -2580,7 +2580,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 71,
+   "_miss": 72,
    "_pend": null,
    "_annule": false
   },
@@ -2592,7 +2592,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 71,
+   "_miss": 72,
    "_pend": null,
    "_annule": false
   },
@@ -2604,7 +2604,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 71,
+   "_miss": 72,
    "_pend": null,
    "_annule": false
   },
@@ -2616,7 +2616,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 71,
+   "_miss": 72,
    "_pend": null,
    "_annule": false
   },
@@ -2628,7 +2628,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 71,
+   "_miss": 72,
    "_pend": null,
    "_annule": false
   },
@@ -2640,7 +2640,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 71,
+   "_miss": 72,
    "_pend": null,
    "_annule": false
   },
@@ -2652,7 +2652,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 71,
+   "_miss": 72,
    "_pend": null,
    "_annule": false
   },
@@ -2664,7 +2664,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 71,
+   "_miss": 72,
    "_pend": null,
    "_annule": false
   },
@@ -3320,18 +3320,6 @@
    "_pend": null,
    "_annule": false
   },
-  "ehfcl/mr-j3/berlin/paris": {
-   "id": "ehfcl/mr-j3/berlin/paris",
-   "journee": "Mr j3",
-   "match": "BERLIN – PARIS",
-   "horaire": "jeu. 3 déc. 18h45",
-   "diffuseur": "",
-   "statut": "",
-   "provisoire": false,
-   "_miss": 97,
-   "_pend": null,
-   "_annule": false
-  },
   "ehfcl/mr-j4/paris/veszprem": {
    "id": "ehfcl/mr-j4/paris/veszprem",
    "journee": "Mr j4",
@@ -3340,7 +3328,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 97,
+   "_miss": 98,
    "_pend": null,
    "_annule": false
   },
@@ -3352,7 +3340,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 97,
+   "_miss": 98,
    "_pend": null,
    "_annule": false
   },
@@ -3364,7 +3352,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 97,
+   "_miss": 98,
    "_pend": null,
    "_annule": false
   },
@@ -3376,7 +3364,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 97,
+   "_miss": 98,
    "_pend": null,
    "_annule": false
   },
