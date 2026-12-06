@@ -742,7 +742,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 76,
+   "_miss": 77,
    "_pend": null,
    "_annule": false
   },
@@ -857,7 +857,7 @@
   "dsl/j13/paris/selestat": {
    "id": "dsl/j13/paris/selestat",
    "journee": "J13",
-   "match": "PARIS – SÉLESTAT",
+   "match": "Paris – Selestat",
    "horaire": "dim. 6 déc. 17h00",
    "diffuseur": "Handball TV",
    "statut": "",
@@ -2208,7 +2208,7 @@
    "diffuseur": "Handball TV",
    "statut": "annulé",
    "provisoire": false,
-   "_miss": 78,
+   "_miss": 79,
    "_pend": null,
    "_annule": true
   },
@@ -2292,7 +2292,7 @@
    "diffuseur": "Handball TV",
    "statut": "annulé",
    "provisoire": false,
-   "_miss": 78,
+   "_miss": 79,
    "_pend": null,
    "_annule": true
   },
@@ -2556,7 +2556,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 77,
+   "_miss": 78,
    "_pend": null,
    "_annule": false
   },
@@ -2568,7 +2568,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 77,
+   "_miss": 78,
    "_pend": null,
    "_annule": false
   },
@@ -2580,7 +2580,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 77,
+   "_miss": 78,
    "_pend": null,
    "_annule": false
   },
@@ -2592,7 +2592,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 77,
+   "_miss": 78,
    "_pend": null,
    "_annule": false
   },
@@ -2604,7 +2604,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 77,
+   "_miss": 78,
    "_pend": null,
    "_annule": false
   },
@@ -2616,7 +2616,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 77,
+   "_miss": 78,
    "_pend": null,
    "_annule": false
   },
@@ -2628,7 +2628,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 77,
+   "_miss": 78,
    "_pend": null,
    "_annule": false
   },
@@ -2640,7 +2640,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 77,
+   "_miss": 78,
    "_pend": null,
    "_annule": false
   },
@@ -2652,7 +2652,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 77,
+   "_miss": 78,
    "_pend": null,
    "_annule": false
   },
@@ -3316,7 +3316,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 103,
+   "_miss": 104,
    "_pend": null,
    "_annule": false
   },
@@ -3328,7 +3328,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 103,
+   "_miss": 104,
    "_pend": null,
    "_annule": false
   },
@@ -3340,7 +3340,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 103,
+   "_miss": 104,
    "_pend": null,
    "_annule": false
   },
@@ -3352,7 +3352,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 103,
+   "_miss": 104,
    "_pend": null,
    "_annule": false
   },
