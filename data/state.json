@@ -742,7 +742,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 74,
+   "_miss": 75,
    "_pend": null,
    "_annule": false
   },
@@ -2140,18 +2140,6 @@
    "_pend": null,
    "_annule": false
   },
-  "pl/j13/dijon/draguignan": {
-   "id": "pl/j13/dijon/draguignan",
-   "journee": "J13",
-   "match": "Dijon – Draguignan",
-   "horaire": "ven. 4 déc. 20h30",
-   "diffuseur": "Handball TV",
-   "statut": "annulé",
-   "provisoire": false,
-   "_miss": 76,
-   "_pend": null,
-   "_annule": true
-  },
   "pl/j13/elite-val-d-oise/pau-billere": {
    "id": "pl/j13/elite-val-d-oise/pau-billere",
    "journee": "J13",
@@ -2220,7 +2208,7 @@
    "diffuseur": "Handball TV",
    "statut": "annulé",
    "provisoire": false,
-   "_miss": 76,
+   "_miss": 77,
    "_pend": null,
    "_annule": true
   },
@@ -2304,7 +2292,7 @@
    "diffuseur": "Handball TV",
    "statut": "annulé",
    "provisoire": false,
-   "_miss": 76,
+   "_miss": 77,
    "_pend": null,
    "_annule": true
   },
@@ -2568,7 +2556,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 75,
+   "_miss": 76,
    "_pend": null,
    "_annule": false
   },
@@ -2580,7 +2568,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 75,
+   "_miss": 76,
    "_pend": null,
    "_annule": false
   },
@@ -2592,7 +2580,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 75,
+   "_miss": 76,
    "_pend": null,
    "_annule": false
   },
@@ -2604,7 +2592,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 75,
+   "_miss": 76,
    "_pend": null,
    "_annule": false
   },
@@ -2616,7 +2604,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 75,
+   "_miss": 76,
    "_pend": null,
    "_annule": false
   },
@@ -2628,7 +2616,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 75,
+   "_miss": 76,
    "_pend": null,
    "_annule": false
   },
@@ -2640,7 +2628,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 75,
+   "_miss": 76,
    "_pend": null,
    "_annule": false
   },
@@ -2652,7 +2640,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 75,
+   "_miss": 76,
    "_pend": null,
    "_annule": false
   },
@@ -2664,7 +2652,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 75,
+   "_miss": 76,
    "_pend": null,
    "_annule": false
   },
@@ -3328,7 +3316,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 101,
+   "_miss": 102,
    "_pend": null,
    "_annule": false
   },
@@ -3340,7 +3328,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 101,
+   "_miss": 102,
    "_pend": null,
    "_annule": false
   },
@@ -3352,7 +3340,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 101,
+   "_miss": 102,
    "_pend": null,
    "_annule": false
   },
@@ -3364,7 +3352,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 101,
+   "_miss": 102,
    "_pend": null,
    "_annule": false
   },
