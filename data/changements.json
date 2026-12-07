@@ -86,5 +86,170 @@
   "avant": "",
   "apres": "sam. 30 janv. 18h00",
   "diffuseur": "Handball TV"
+ },
+ {
+  "ts": "2026-12-07T14:13",
+  "comp": "Daikin StarLigue",
+  "type": "nouveau",
+  "id": "dsl/j16/aix/dunkerque",
+  "journee": "J16",
+  "match": "AIX – DUNKERQUE",
+  "avant": "",
+  "apres": "ven. 5 févr. 20h00",
+  "diffuseur": "Handball TV"
+ },
+ {
+  "ts": "2026-12-07T14:13",
+  "comp": "Daikin StarLigue",
+  "type": "nouveau",
+  "id": "dsl/j16/montpellier/tremblay",
+  "journee": "J16",
+  "match": "MONTPELLIER – TREMBLAY",
+  "avant": "",
+  "apres": "ven. 5 févr. 20h00",
+  "diffuseur": "Handball TV"
+ },
+ {
+  "ts": "2026-12-07T14:13",
+  "comp": "Daikin StarLigue",
+  "type": "nouveau",
+  "id": "dsl/j16/selestat/toulouse",
+  "journee": "J16",
+  "match": "SÉLESTAT – TOULOUSE",
+  "avant": "",
+  "apres": "ven. 5 févr. 20h30",
+  "diffuseur": "Handball TV"
+ },
+ {
+  "ts": "2026-12-07T14:13",
+  "comp": "Daikin StarLigue",
+  "type": "nouveau",
+  "id": "dsl/j16/nimes/chartres",
+  "journee": "J16",
+  "match": "NÎMES – CHARTRES",
+  "avant": "",
+  "apres": "sam. 6 févr. 20h00",
+  "diffuseur": "Handball TV"
+ },
+ {
+  "ts": "2026-12-07T14:13",
+  "comp": "ProLigue",
+  "type": "nouveau",
+  "id": "pl/j17/elite-val-d-oise/cherbourg",
+  "journee": "J17",
+  "match": "ELITE VAL D OISE – CHERBOURG",
+  "avant": "",
+  "apres": "ven. 5 févr. 20h30",
+  "diffuseur": "Handball TV"
+ },
+ {
+  "ts": "2026-12-07T14:13",
+  "comp": "ProLigue",
+  "type": "nouveau",
+  "id": "pl/j17/frontignan/besancon",
+  "journee": "J17",
+  "match": "FRONTIGNAN – BESANÇON",
+  "avant": "",
+  "apres": "ven. 5 févr. 20h30",
+  "diffuseur": "Handball TV"
+ },
+ {
+  "ts": "2026-12-07T14:13",
+  "comp": "ProLigue",
+  "type": "nouveau",
+  "id": "pl/j17/ivry/dijon",
+  "journee": "J17",
+  "match": "IVRY – DIJON",
+  "avant": "",
+  "apres": "ven. 5 févr. 20h30",
+  "diffuseur": "Handball TV"
+ },
+ {
+  "ts": "2026-12-07T14:13",
+  "comp": "ProLigue",
+  "type": "nouveau",
+  "id": "pl/j17/massy/saintes",
+  "journee": "J17",
+  "match": "MASSY – SAINTES",
+  "avant": "",
+  "apres": "ven. 5 févr. 20h30",
+  "diffuseur": "Handball TV"
+ },
+ {
+  "ts": "2026-12-07T14:13",
+  "comp": "ProLigue",
+  "type": "nouveau",
+  "id": "pl/j17/pau-billere/valence",
+  "journee": "J17",
+  "match": "PAU BILLÈRE – VALENCE",
+  "avant": "",
+  "apres": "ven. 5 févr. 20h30",
+  "diffuseur": "Handball TV"
+ },
+ {
+  "ts": "2026-12-07T14:13",
+  "comp": "ProLigue",
+  "type": "nouveau",
+  "id": "pl/j17/pontault/cournon",
+  "journee": "J17",
+  "match": "PONTAULT – COURNON",
+  "avant": "",
+  "apres": "ven. 5 févr. 20h30",
+  "diffuseur": "Handball TV"
+ },
+ {
+  "ts": "2026-12-07T14:13",
+  "comp": "ProLigue",
+  "type": "nouveau",
+  "id": "pl/j17/sarrebourg/istres",
+  "journee": "J17",
+  "match": "SARREBOURG – ISTRES",
+  "avant": "",
+  "apres": "sam. 6 févr. 20h30",
+  "diffuseur": "Handball TV"
+ },
+ {
+  "ts": "2026-12-07T14:13",
+  "comp": "Coupe de France",
+  "type": "nouveau",
+  "id": "cdf/1-4/paris/cesson-rennes",
+  "journee": "1 4",
+  "match": "PARIS – CESSON-RENNES",
+  "avant": "",
+  "apres": "ven. 18 déc. 20h00",
+  "diffuseur": ""
+ },
+ {
+  "ts": "2026-12-07T14:13",
+  "comp": "Coupe de France",
+  "type": "nouveau",
+  "id": "cdf/1-4/saint-raphael/montpellier",
+  "journee": "1 4",
+  "match": "SAINT-RAPHAËL – MONTPELLIER",
+  "avant": "",
+  "apres": "ven. 18 déc. 20h00",
+  "diffuseur": ""
+ },
+ {
+  "ts": "2026-12-07T14:13",
+  "comp": "Coupe de France",
+  "type": "nouveau",
+  "id": "cdf/1-4/toulouse/nantes",
+  "journee": "1 4",
+  "match": "TOULOUSE – NANTES",
+  "avant": "",
+  "apres": "ven. 18 déc. 20h30",
+  "diffuseur": ""
+ },
+ {
+  "ts": "2026-12-07T14:13",
+  "comp": "Coupe de France",
+  "type": "nouveau",
+  "id": "cdf/1-4/pau-billere/chartres",
+  "journee": "1 4",
+  "match": "PAU BILLÈRE – CHARTRES",
+  "avant": "",
+  "apres": "sam. 19 déc. 17h00",
+  "diffuseur": ""
  }
 ]
