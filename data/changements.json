@@ -163,5 +163,49 @@
   "avant": "",
   "apres": "sam. 19 déc. 17h00",
   "diffuseur": ""
+ },
+ {
+  "ts": "2026-12-09T13:39",
+  "comp": "Ligue Européenne EHF",
+  "type": "nouveau",
+  "id": "eurehf/play-off-aller/rk-partizan/nantes",
+  "journee": "Play off aller",
+  "match": "RK PARTIZAN – NANTES",
+  "avant": "",
+  "apres": "mar. 9 févr. 20h45",
+  "diffuseur": ""
+ },
+ {
+  "ts": "2026-12-09T13:39",
+  "comp": "Ligue Européenne EHF",
+  "type": "nouveau",
+  "id": "eurehf/play-off-aller/montpellier/limoges",
+  "journee": "Play off aller",
+  "match": "MONTPELLIER – LIMOGES",
+  "avant": "",
+  "apres": "mar. 16 févr. 20h45",
+  "diffuseur": ""
+ },
+ {
+  "ts": "2026-12-09T13:39",
+  "comp": "Ligue Européenne EHF",
+  "type": "nouveau",
+  "id": "eurehf/play-off-retour/nantes/rk-partizan",
+  "journee": "Play off retour",
+  "match": "NANTES – RK PARTIZAN",
+  "avant": "",
+  "apres": "mar. 23 févr. 20h45",
+  "diffuseur": ""
+ },
+ {
+  "ts": "2026-12-09T13:39",
+  "comp": "Ligue Européenne EHF",
+  "type": "nouveau",
+  "id": "eurehf/play-off-retour/limoges/montpellier",
+  "journee": "Play off retour",
+  "match": "LIMOGES – MONTPELLIER",
+  "avant": "",
+  "apres": "mar. 2 mars. 20h45",
+  "diffuseur": ""
  }
 ]

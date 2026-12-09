@@ -742,7 +742,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 82,
+   "_miss": 83,
    "_pend": null,
    "_annule": false
   },
@@ -982,7 +982,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 2,
+   "_miss": 3,
    "_pend": null,
    "_annule": false
   },
@@ -994,7 +994,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 2,
+   "_miss": 3,
    "_pend": null,
    "_annule": false
   },
@@ -1006,7 +1006,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 2,
+   "_miss": 3,
    "_pend": null,
    "_annule": false
   },
@@ -1018,7 +1018,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 2,
+   "_miss": 3,
    "_pend": null,
    "_annule": false
   }
@@ -2256,7 +2256,7 @@
    "diffuseur": "Handball TV",
    "statut": "annulé",
    "provisoire": false,
-   "_miss": 84,
+   "_miss": 85,
    "_pend": null,
    "_annule": true
   },
@@ -2340,7 +2340,7 @@
    "diffuseur": "Handball TV",
    "statut": "annulé",
    "provisoire": false,
-   "_miss": 84,
+   "_miss": 85,
    "_pend": null,
    "_annule": true
   },
@@ -2604,7 +2604,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 83,
+   "_miss": 84,
    "_pend": null,
    "_annule": false
   },
@@ -2616,7 +2616,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 83,
+   "_miss": 84,
    "_pend": null,
    "_annule": false
   },
@@ -2628,7 +2628,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 83,
+   "_miss": 84,
    "_pend": null,
    "_annule": false
   },
@@ -2640,7 +2640,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 83,
+   "_miss": 84,
    "_pend": null,
    "_annule": false
   },
@@ -2652,7 +2652,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 83,
+   "_miss": 84,
    "_pend": null,
    "_annule": false
   },
@@ -2664,7 +2664,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 83,
+   "_miss": 84,
    "_pend": null,
    "_annule": false
   },
@@ -2676,7 +2676,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 83,
+   "_miss": 84,
    "_pend": null,
    "_annule": false
   },
@@ -2688,7 +2688,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 83,
+   "_miss": 84,
    "_pend": null,
    "_annule": false
   },
@@ -2700,7 +2700,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 83,
+   "_miss": 84,
    "_pend": null,
    "_annule": false
   },
@@ -3496,7 +3496,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 109,
+   "_miss": 110,
    "_pend": null,
    "_annule": false
   },
@@ -3508,7 +3508,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 109,
+   "_miss": 110,
    "_pend": null,
    "_annule": false
   },
@@ -3520,7 +3520,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 109,
+   "_miss": 110,
    "_pend": null,
    "_annule": false
   },
@@ -3532,7 +3532,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 109,
+   "_miss": 110,
    "_pend": null,
    "_annule": false
   },
@@ -3940,6 +3940,54 @@
    "match": "Limoges – Irun",
    "horaire": "mar. 13 oct. 20h45",
    "diffuseur": "Handball TV",
+   "statut": "",
+   "provisoire": false,
+   "_miss": 0,
+   "_pend": null,
+   "_annule": false
+  },
+  "eurehf/play-off-aller/rk-partizan/nantes": {
+   "id": "eurehf/play-off-aller/rk-partizan/nantes",
+   "journee": "Play off aller",
+   "match": "RK PARTIZAN – NANTES",
+   "horaire": "mar. 9 févr. 20h45",
+   "diffuseur": "",
+   "statut": "",
+   "provisoire": false,
+   "_miss": 0,
+   "_pend": null,
+   "_annule": false
+  },
+  "eurehf/play-off-aller/montpellier/limoges": {
+   "id": "eurehf/play-off-aller/montpellier/limoges",
+   "journee": "Play off aller",
+   "match": "MONTPELLIER – LIMOGES",
+   "horaire": "mar. 16 févr. 20h45",
+   "diffuseur": "",
+   "statut": "",
+   "provisoire": false,
+   "_miss": 0,
+   "_pend": null,
+   "_annule": false
+  },
+  "eurehf/play-off-retour/nantes/rk-partizan": {
+   "id": "eurehf/play-off-retour/nantes/rk-partizan",
+   "journee": "Play off retour",
+   "match": "NANTES – RK PARTIZAN",
+   "horaire": "mar. 23 févr. 20h45",
+   "diffuseur": "",
+   "statut": "",
+   "provisoire": false,
+   "_miss": 0,
+   "_pend": null,
+   "_annule": false
+  },
+  "eurehf/play-off-retour/limoges/montpellier": {
+   "id": "eurehf/play-off-retour/limoges/montpellier",
+   "journee": "Play off retour",
+   "match": "LIMOGES – MONTPELLIER",
+   "horaire": "mar. 2 mars. 20h45",
+   "diffuseur": "",
    "statut": "",
    "provisoire": false,
    "_miss": 0,
