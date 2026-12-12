@@ -742,7 +742,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 86,
+   "_miss": 87,
    "_pend": null,
    "_annule": false
   },
@@ -869,7 +869,7 @@
   "dsl/j14/aix/saint-raphael": {
    "id": "dsl/j14/aix/saint-raphael",
    "journee": "J14",
-   "match": "AIX – SAINT-RAPHAËL",
+   "match": "Aix – Saint Raphael",
    "horaire": "ven. 11 déc. 20h00",
    "diffuseur": "Handball TV",
    "statut": "",
@@ -881,7 +881,7 @@
   "dsl/j14/chambery/cesson-rennes": {
    "id": "dsl/j14/chambery/cesson-rennes",
    "journee": "J14",
-   "match": "CHAMBÉRY – CESSON-RENNES",
+   "match": "Chambery – Cesson Rennes",
    "horaire": "ven. 11 déc. 20h00",
    "diffuseur": "Handball TV",
    "statut": "",
@@ -893,7 +893,7 @@
   "dsl/j14/dunkerque/tremblay": {
    "id": "dsl/j14/dunkerque/tremblay",
    "journee": "J14",
-   "match": "DUNKERQUE – TREMBLAY",
+   "match": "Dunkerque – Tremblay",
    "horaire": "ven. 11 déc. 20h00",
    "diffuseur": "Handball TV",
    "statut": "",
@@ -905,7 +905,7 @@
   "dsl/j14/montpellier/caen": {
    "id": "dsl/j14/montpellier/caen",
    "journee": "J14",
-   "match": "MONTPELLIER – CAEN",
+   "match": "Montpellier – Caen",
    "horaire": "ven. 11 déc. 20h00",
    "diffuseur": "Handball TV",
    "statut": "",
@@ -917,7 +917,7 @@
   "dsl/j14/selestat/limoges": {
    "id": "dsl/j14/selestat/limoges",
    "journee": "J14",
-   "match": "SÉLESTAT – LIMOGES",
+   "match": "Selestat – Limoges",
    "horaire": "ven. 11 déc. 20h30",
    "diffuseur": "Handball TV",
    "statut": "",
@@ -982,7 +982,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 6,
+   "_miss": 7,
    "_pend": null,
    "_annule": false
   },
@@ -994,7 +994,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 6,
+   "_miss": 7,
    "_pend": null,
    "_annule": false
   },
@@ -1006,7 +1006,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 6,
+   "_miss": 7,
    "_pend": null,
    "_annule": false
   },
@@ -1018,7 +1018,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 6,
+   "_miss": 7,
    "_pend": null,
    "_annule": false
   }
@@ -2215,7 +2215,7 @@
   "pl/j14/valence/frontignan": {
    "id": "pl/j14/valence/frontignan",
    "journee": "J14",
-   "match": "VALENCE – FRONTIGNAN",
+   "match": "Valence – Frontignan",
    "horaire": "ven. 11 déc. 20h30",
    "diffuseur": "Handball TV + beIN SPORTS",
    "statut": "",
@@ -2227,7 +2227,7 @@
   "pl/j14/besancon/cournon": {
    "id": "pl/j14/besancon/cournon",
    "journee": "J14",
-   "match": "BESANÇON – COURNON",
+   "match": "Besancon – Cournon",
    "horaire": "ven. 11 déc. 20h30",
    "diffuseur": "Handball TV",
    "statut": "",
@@ -2239,7 +2239,7 @@
   "pl/j14/cherbourg/dijon": {
    "id": "pl/j14/cherbourg/dijon",
    "journee": "J14",
-   "match": "CHERBOURG – DIJON",
+   "match": "Cherbourg – Dijon",
    "horaire": "ven. 11 déc. 20h30",
    "diffuseur": "Handball TV",
    "statut": "",
@@ -2256,14 +2256,14 @@
    "diffuseur": "Handball TV",
    "statut": "annulé",
    "provisoire": false,
-   "_miss": 88,
+   "_miss": 89,
    "_pend": null,
    "_annule": true
   },
   "pl/j14/pau-billere/creteil": {
    "id": "pl/j14/pau-billere/creteil",
    "journee": "J14",
-   "match": "PAU BILLÈRE – CRÉTEIL",
+   "match": "Pau Billere – Creteil",
    "horaire": "ven. 11 déc. 20h30",
    "diffuseur": "Handball TV",
    "statut": "",
@@ -2275,7 +2275,7 @@
   "pl/j14/pontault/sarrebourg": {
    "id": "pl/j14/pontault/sarrebourg",
    "journee": "J14",
-   "match": "PONTAULT – SARREBOURG",
+   "match": "Pontault – Sarrebourg",
    "horaire": "ven. 11 déc. 20h30",
    "diffuseur": "Handball TV",
    "statut": "",
@@ -2287,7 +2287,7 @@
   "pl/j14/saintes/istres": {
    "id": "pl/j14/saintes/istres",
    "journee": "J14",
-   "match": "SAINTES – ISTRES",
+   "match": "Saintes – Istres",
    "horaire": "ven. 11 déc. 20h30",
    "diffuseur": "Handball TV",
    "statut": "",
@@ -2340,7 +2340,7 @@
    "diffuseur": "Handball TV",
    "statut": "annulé",
    "provisoire": false,
-   "_miss": 88,
+   "_miss": 89,
    "_pend": null,
    "_annule": true
   },
@@ -2604,7 +2604,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 87,
+   "_miss": 88,
    "_pend": null,
    "_annule": false
   },
@@ -2616,7 +2616,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 87,
+   "_miss": 88,
    "_pend": null,
    "_annule": false
   },
@@ -2628,7 +2628,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 87,
+   "_miss": 88,
    "_pend": null,
    "_annule": false
   },
@@ -2640,7 +2640,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 87,
+   "_miss": 88,
    "_pend": null,
    "_annule": false
   },
@@ -2652,7 +2652,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 87,
+   "_miss": 88,
    "_pend": null,
    "_annule": false
   },
@@ -2664,7 +2664,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 87,
+   "_miss": 88,
    "_pend": null,
    "_annule": false
   },
@@ -2676,7 +2676,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 87,
+   "_miss": 88,
    "_pend": null,
    "_annule": false
   },
@@ -2688,7 +2688,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 87,
+   "_miss": 88,
    "_pend": null,
    "_annule": false
   },
@@ -2700,7 +2700,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 87,
+   "_miss": 88,
    "_pend": null,
    "_annule": false
   },
@@ -3488,18 +3488,6 @@
    "_pend": null,
    "_annule": false
   },
-  "ehfcl/mr-j4/paris/veszprem": {
-   "id": "ehfcl/mr-j4/paris/veszprem",
-   "journee": "Mr j4",
-   "match": "PARIS – VESZPREM",
-   "horaire": "jeu. 10 déc. 20h45",
-   "diffuseur": "",
-   "statut": "",
-   "provisoire": false,
-   "_miss": 113,
-   "_pend": null,
-   "_annule": false
-  },
   "ehfcl/mr-j5/paris/melsungen": {
    "id": "ehfcl/mr-j5/paris/melsungen",
    "journee": "Mr j5",
@@ -3508,7 +3496,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 113,
+   "_miss": 114,
    "_pend": null,
    "_annule": false
   },
@@ -3520,7 +3508,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 113,
+   "_miss": 114,
    "_pend": null,
    "_annule": false
   },
@@ -3532,7 +3520,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 113,
+   "_miss": 114,
    "_pend": null,
    "_annule": false
   },
