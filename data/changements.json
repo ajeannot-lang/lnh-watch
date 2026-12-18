@@ -152,5 +152,16 @@
   "avant": "",
   "apres": "ven. 12 févr. 20h30",
   "diffuseur": "Handball TV"
+ },
+ {
+  "ts": "2026-12-18T12:36",
+  "comp": "Daikin StarLigue",
+  "type": "nouveau",
+  "id": "dsl/j16/cesson-rennes/paris",
+  "journee": "J16",
+  "match": "CESSON-RENNES – PARIS",
+  "avant": "",
+  "apres": "ven. 5 févr. 20h30",
+  "diffuseur": "Handball TV"
  }
 ]
