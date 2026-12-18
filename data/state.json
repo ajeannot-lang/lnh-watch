@@ -742,7 +742,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 101,
+   "_miss": 102,
    "_pend": null,
    "_annule": false
   },
@@ -994,7 +994,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 21,
+   "_miss": 22,
    "_pend": null,
    "_annule": false
   },
@@ -1018,7 +1018,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 21,
+   "_miss": 22,
    "_pend": null,
    "_annule": false
   },
@@ -2395,7 +2395,7 @@
   "pl/j15/creteil/saintes": {
    "id": "pl/j15/creteil/saintes",
    "journee": "J15",
-   "match": "CRÉTEIL – SAINTES",
+   "match": "Creteil – Saintes",
    "horaire": "ven. 18 déc. 20h30",
    "diffuseur": "Handball TV",
    "statut": "",
@@ -2407,7 +2407,7 @@
   "pl/j15/dijon/valence": {
    "id": "pl/j15/dijon/valence",
    "journee": "J15",
-   "match": "DIJON – VALENCE",
+   "match": "Dijon – Valence",
    "horaire": "ven. 18 déc. 20h30",
    "diffuseur": "Handball TV",
    "statut": "",
@@ -2424,14 +2424,14 @@
    "diffuseur": "Handball TV",
    "statut": "annulé",
    "provisoire": false,
-   "_miss": 103,
+   "_miss": 104,
    "_pend": null,
    "_annule": true
   },
   "pl/j15/elite-val-d-oise/cournon": {
    "id": "pl/j15/elite-val-d-oise/cournon",
    "journee": "J15",
-   "match": "ELITE VAL D OISE – COURNON",
+   "match": "Elite Val D Oise – Cournon",
    "horaire": "ven. 18 déc. 20h30",
    "diffuseur": "Handball TV",
    "statut": "",
@@ -2443,7 +2443,7 @@
   "pl/j15/frontignan/istres": {
    "id": "pl/j15/frontignan/istres",
    "journee": "J15",
-   "match": "FRONTIGNAN – ISTRES",
+   "match": "Frontignan – Istres",
    "horaire": "ven. 18 déc. 20h30",
    "diffuseur": "Handball TV",
    "statut": "",
@@ -2455,7 +2455,7 @@
   "pl/j15/massy/besancon": {
    "id": "pl/j15/massy/besancon",
    "journee": "J15",
-   "match": "MASSY – BESANÇON",
+   "match": "Massy – Besancon",
    "horaire": "ven. 18 déc. 20h30",
    "diffuseur": "Handball TV",
    "statut": "",
@@ -2659,7 +2659,7 @@
   "pl/j15/ivry/cherbourg": {
    "id": "pl/j15/ivry/cherbourg",
    "journee": "J15",
-   "match": "IVRY – CHERBOURG",
+   "match": "Ivry – Cherbourg",
    "horaire": "ven. 18 déc. 20h30",
    "diffuseur": "Handball TV",
    "statut": "",
@@ -2688,7 +2688,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 102,
+   "_miss": 103,
    "_pend": null,
    "_annule": false
   },
@@ -2700,7 +2700,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 102,
+   "_miss": 103,
    "_pend": null,
    "_annule": false
   },
@@ -2712,7 +2712,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 102,
+   "_miss": 103,
    "_pend": null,
    "_annule": false
   },
@@ -2724,7 +2724,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 102,
+   "_miss": 103,
    "_pend": null,
    "_annule": false
   },
@@ -2736,7 +2736,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 102,
+   "_miss": 103,
    "_pend": null,
    "_annule": false
   },
@@ -2748,7 +2748,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 102,
+   "_miss": 103,
    "_pend": null,
    "_annule": false
   },
@@ -2760,7 +2760,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 102,
+   "_miss": 103,
    "_pend": null,
    "_annule": false
   },
@@ -2772,7 +2772,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 102,
+   "_miss": 103,
    "_pend": null,
    "_annule": false
   },
@@ -2784,7 +2784,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 102,
+   "_miss": 103,
    "_pend": null,
    "_annule": false
   },
@@ -3333,7 +3333,7 @@
   "cdf/1-4/paris/cesson-rennes": {
    "id": "cdf/1-4/paris/cesson-rennes",
    "journee": "1 4",
-   "match": "PARIS – CESSON-RENNES",
+   "match": "Paris – Cesson Rennes",
    "horaire": "ven. 18 déc. 20h00",
    "diffuseur": "Handball TV",
    "statut": "",
@@ -3345,7 +3345,7 @@
   "cdf/1-4/saint-raphael/montpellier": {
    "id": "cdf/1-4/saint-raphael/montpellier",
    "journee": "1 4",
-   "match": "SAINT-RAPHAËL – MONTPELLIER",
+   "match": "Saint Raphael – Montpellier",
    "horaire": "ven. 18 déc. 20h00",
    "diffuseur": "Handball TV",
    "statut": "",
@@ -3357,7 +3357,7 @@
   "cdf/1-4/toulouse/nantes": {
    "id": "cdf/1-4/toulouse/nantes",
    "journee": "1 4",
-   "match": "TOULOUSE – NANTES",
+   "match": "Toulouse – Nantes",
    "horaire": "ven. 18 déc. 20h30",
    "diffuseur": "Handball TV",
    "statut": "",
@@ -3664,7 +3664,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 128,
+   "_miss": 129,
    "_pend": null,
    "_annule": false
   },
@@ -3676,7 +3676,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 128,
+   "_miss": 129,
    "_pend": null,
    "_annule": false
   },
@@ -3688,7 +3688,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 128,
+   "_miss": 129,
    "_pend": null,
    "_annule": false
   },
