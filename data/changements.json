@@ -163,5 +163,27 @@
   "avant": "",
   "apres": "ven. 5 févr. 20h30",
   "diffuseur": "Handball TV"
+ },
+ {
+  "ts": "2026-12-21T08:49",
+  "comp": "Daikin StarLigue",
+  "type": "nouveau",
+  "id": "dsl/j16/saran/saint-raphael",
+  "journee": "J16",
+  "match": "SARAN – SAINT-RAPHAËL",
+  "avant": "",
+  "apres": "ven. 5 févr. 20h00",
+  "diffuseur": "Handball TV"
+ },
+ {
+  "ts": "2026-12-21T08:49",
+  "comp": "Daikin StarLigue",
+  "type": "nouveau",
+  "id": "dsl/j18/saran/aix",
+  "journee": "J18",
+  "match": "SARAN – AIX",
+  "avant": "",
+  "apres": "ven. 19 févr. 20h00",
+  "diffuseur": "Handball TV"
  }
 ]
