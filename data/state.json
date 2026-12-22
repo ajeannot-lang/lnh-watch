@@ -665,7 +665,7 @@
   "dsl/j15/saint-raphael/montpellier": {
    "id": "dsl/j15/saint-raphael/montpellier",
    "journee": "J15",
-   "match": "SAINT-RAPHAËL – MONTPELLIER",
+   "match": "Saint Raphael – Montpellier",
    "horaire": "mar. 22 déc. 20h00",
    "diffuseur": "Handball TV",
    "statut": "",
@@ -677,7 +677,7 @@
   "dsl/j15/toulouse/chambery": {
    "id": "dsl/j15/toulouse/chambery",
    "journee": "J15",
-   "match": "TOULOUSE – CHAMBÉRY",
+   "match": "Toulouse – Chambery",
    "horaire": "mar. 22 déc. 20h00",
    "diffuseur": "Handball TV",
    "statut": "",
@@ -742,7 +742,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 119,
+   "_miss": 120,
    "_pend": null,
    "_annule": false
   },
@@ -929,7 +929,7 @@
   "dsl/j15/dunkerque/saran": {
    "id": "dsl/j15/dunkerque/saran",
    "journee": "J15",
-   "match": "DUNKERQUE – SARAN",
+   "match": "Dunkerque – Saran",
    "horaire": "mar. 22 déc. 20h00",
    "diffuseur": "Handball TV",
    "statut": "",
@@ -965,7 +965,7 @@
   "dsl/j15/tremblay/aix": {
    "id": "dsl/j15/tremblay/aix",
    "journee": "J15",
-   "match": "TREMBLAY – AIX",
+   "match": "Tremblay – Aix",
    "horaire": "mar. 22 déc. 20h30",
    "diffuseur": "Handball TV",
    "statut": "",
@@ -994,7 +994,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 39,
+   "_miss": 40,
    "_pend": null,
    "_annule": false
   },
@@ -1018,7 +1018,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 39,
+   "_miss": 40,
    "_pend": null,
    "_annule": false
   },
@@ -2700,7 +2700,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 120,
+   "_miss": 121,
    "_pend": null,
    "_annule": false
   },
@@ -2712,7 +2712,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 120,
+   "_miss": 121,
    "_pend": null,
    "_annule": false
   },
@@ -2724,7 +2724,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 120,
+   "_miss": 121,
    "_pend": null,
    "_annule": false
   },
@@ -2736,7 +2736,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 120,
+   "_miss": 121,
    "_pend": null,
    "_annule": false
   },
@@ -2748,7 +2748,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 120,
+   "_miss": 121,
    "_pend": null,
    "_annule": false
   },
@@ -2760,7 +2760,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 120,
+   "_miss": 121,
    "_pend": null,
    "_annule": false
   },
@@ -2772,7 +2772,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 120,
+   "_miss": 121,
    "_pend": null,
    "_annule": false
   },
@@ -2784,7 +2784,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 120,
+   "_miss": 121,
    "_pend": null,
    "_annule": false
   },
@@ -2796,14 +2796,14 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 120,
+   "_miss": 121,
    "_pend": null,
    "_annule": false
   },
   "pl/j16/cherbourg/creteil": {
    "id": "pl/j16/cherbourg/creteil",
    "journee": "J16",
-   "match": "CHERBOURG – CRÉTEIL",
+   "match": "Cherbourg – Creteil",
    "horaire": "mar. 22 déc. 20h00",
    "diffuseur": "Handball TV",
    "statut": "",
@@ -2815,7 +2815,7 @@
   "pl/j16/istres/dijon": {
    "id": "pl/j16/istres/dijon",
    "journee": "J16",
-   "match": "ISTRES – DIJON",
+   "match": "Istres – Dijon",
    "horaire": "mar. 22 déc. 20h00",
    "diffuseur": "Handball TV",
    "statut": "",
@@ -2827,7 +2827,7 @@
   "pl/j16/besancon/sarrebourg": {
    "id": "pl/j16/besancon/sarrebourg",
    "journee": "J16",
-   "match": "BESANÇON – SARREBOURG",
+   "match": "Besancon – Sarrebourg",
    "horaire": "mar. 22 déc. 20h30",
    "diffuseur": "Handball TV",
    "statut": "",
@@ -2839,7 +2839,7 @@
   "pl/j16/cournon/ivry": {
    "id": "pl/j16/cournon/ivry",
    "journee": "J16",
-   "match": "COURNON – IVRY",
+   "match": "Cournon – Ivry",
    "horaire": "mar. 22 déc. 20h30",
    "diffuseur": "Handball TV",
    "statut": "",
@@ -2851,7 +2851,7 @@
   "pl/j16/pontault/massy": {
    "id": "pl/j16/pontault/massy",
    "journee": "J16",
-   "match": "PONTAULT – MASSY",
+   "match": "Pontault – Massy",
    "horaire": "mar. 22 déc. 20h30",
    "diffuseur": "Handball TV",
    "statut": "",
@@ -2863,7 +2863,7 @@
   "pl/j16/valence/elite-val-d-oise": {
    "id": "pl/j16/valence/elite-val-d-oise",
    "journee": "J16",
-   "match": "VALENCE – ELITE VAL D OISE",
+   "match": "Valence – Elite Val D Oise",
    "horaire": "mar. 22 déc. 20h30",
    "diffuseur": "Handball TV + beIN SPORTS",
    "statut": "",
@@ -4660,7 +4660,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 146,
+   "_miss": 147,
    "_pend": null,
    "_annule": false
   },
@@ -4672,7 +4672,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 146,
+   "_miss": 147,
    "_pend": null,
    "_annule": false
   },
@@ -4684,7 +4684,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 146,
+   "_miss": 147,
    "_pend": null,
    "_annule": false
   },
