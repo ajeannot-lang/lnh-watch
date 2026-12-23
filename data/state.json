@@ -742,7 +742,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 123,
+   "_miss": 124,
    "_pend": null,
    "_annule": false
   },
@@ -941,7 +941,7 @@
   "dsl/j15/chartres/selestat": {
    "id": "dsl/j15/chartres/selestat",
    "journee": "J15",
-   "match": "CHARTRES – SÉLESTAT",
+   "match": "Chartres – Selestat",
    "horaire": "mer. 23 déc. 20h00",
    "diffuseur": "Handball TV",
    "statut": "",
@@ -953,7 +953,7 @@
   "dsl/j15/caen/cesson-rennes": {
    "id": "dsl/j15/caen/cesson-rennes",
    "journee": "J15",
-   "match": "CAEN – CESSON-RENNES",
+   "match": "Caen – Cesson Rennes",
    "horaire": "mer. 23 déc. 20h30",
    "diffuseur": "Handball TV",
    "statut": "",
@@ -994,7 +994,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 43,
+   "_miss": 44,
    "_pend": null,
    "_annule": false
   },
@@ -1018,7 +1018,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 43,
+   "_miss": 44,
    "_pend": null,
    "_annule": false
   },
@@ -2700,7 +2700,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 124,
+   "_miss": 125,
    "_pend": null,
    "_annule": false
   },
@@ -2712,7 +2712,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 124,
+   "_miss": 125,
    "_pend": null,
    "_annule": false
   },
@@ -2724,7 +2724,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 124,
+   "_miss": 125,
    "_pend": null,
    "_annule": false
   },
@@ -2736,7 +2736,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 124,
+   "_miss": 125,
    "_pend": null,
    "_annule": false
   },
@@ -2748,7 +2748,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 124,
+   "_miss": 125,
    "_pend": null,
    "_annule": false
   },
@@ -2760,7 +2760,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 124,
+   "_miss": 125,
    "_pend": null,
    "_annule": false
   },
@@ -2772,7 +2772,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 124,
+   "_miss": 125,
    "_pend": null,
    "_annule": false
   },
@@ -2784,7 +2784,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 124,
+   "_miss": 125,
    "_pend": null,
    "_annule": false
   },
@@ -2796,7 +2796,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 124,
+   "_miss": 125,
    "_pend": null,
    "_annule": false
   },
@@ -2875,7 +2875,7 @@
   "pl/j16/pau-billere/frontignan": {
    "id": "pl/j16/pau-billere/frontignan",
    "journee": "J16",
-   "match": "PAU BILLÈRE – FRONTIGNAN",
+   "match": "Pau Billere – Frontignan",
    "horaire": "mer. 23 déc. 20h30",
    "diffuseur": "Handball TV",
    "statut": "",
@@ -4660,7 +4660,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 150,
+   "_miss": 151,
    "_pend": null,
    "_annule": false
   },
@@ -4672,7 +4672,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 150,
+   "_miss": 151,
    "_pend": null,
    "_annule": false
   },
@@ -4684,7 +4684,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 150,
+   "_miss": 151,
    "_pend": null,
    "_annule": false
   },
