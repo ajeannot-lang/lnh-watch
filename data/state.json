@@ -742,7 +742,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 126,
+   "_miss": 127,
    "_pend": null,
    "_annule": false
   },
@@ -994,7 +994,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 46,
+   "_miss": 47,
    "_pend": null,
    "_annule": false
   },
@@ -1018,7 +1018,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 46,
+   "_miss": 47,
    "_pend": null,
    "_annule": false
   },
@@ -1135,6 +1135,30 @@
    "journee": "J18",
    "match": "SARAN – AIX",
    "horaire": "ven. 19 févr. 20h00",
+   "diffuseur": "Handball TV",
+   "statut": "",
+   "provisoire": false,
+   "_miss": 0,
+   "_pend": null,
+   "_annule": false
+  },
+  "dsl/j17/paris/saran": {
+   "id": "dsl/j17/paris/saran",
+   "journee": "J17",
+   "match": "PARIS – SARAN",
+   "horaire": "dim. 14 févr. 16h00",
+   "diffuseur": "Handball TV",
+   "statut": "",
+   "provisoire": false,
+   "_miss": 0,
+   "_pend": null,
+   "_annule": false
+  },
+  "dsl/j18/cesson-rennes/saint-raphael": {
+   "id": "dsl/j18/cesson-rennes/saint-raphael",
+   "journee": "J18",
+   "match": "CESSON-RENNES – SAINT-RAPHAËL",
+   "horaire": "sam. 20 févr. 19h00",
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
@@ -2683,10 +2707,10 @@
   "pl/j15/sarrebourg/pau-billere": {
    "id": "pl/j15/sarrebourg/pau-billere",
    "journee": "J15",
-   "match": "Sarrebourg – Pau Billere",
+   "match": "SARREBOURG – PAU BILLÈRE",
    "horaire": "sam. 30 janv. 18h00",
    "diffuseur": "Handball TV",
-   "statut": "reporté",
+   "statut": "",
    "provisoire": false,
    "_miss": 0,
    "_pend": null,
@@ -2700,7 +2724,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 127,
+   "_miss": 128,
    "_pend": null,
    "_annule": false
   },
@@ -2712,7 +2736,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 127,
+   "_miss": 128,
    "_pend": null,
    "_annule": false
   },
@@ -2724,7 +2748,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 127,
+   "_miss": 128,
    "_pend": null,
    "_annule": false
   },
@@ -2736,7 +2760,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 127,
+   "_miss": 128,
    "_pend": null,
    "_annule": false
   },
@@ -2748,7 +2772,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 127,
+   "_miss": 128,
    "_pend": null,
    "_annule": false
   },
@@ -2760,7 +2784,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 127,
+   "_miss": 128,
    "_pend": null,
    "_annule": false
   },
@@ -2772,7 +2796,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 127,
+   "_miss": 128,
    "_pend": null,
    "_annule": false
   },
@@ -2784,7 +2808,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 127,
+   "_miss": 128,
    "_pend": null,
    "_annule": false
   },
@@ -2796,7 +2820,7 @@
    "diffuseur": "Handball TV",
    "statut": "",
    "provisoire": false,
-   "_miss": 127,
+   "_miss": 128,
    "_pend": null,
    "_annule": false
   },
@@ -4660,7 +4684,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 153,
+   "_miss": 154,
    "_pend": null,
    "_annule": false
   },
@@ -4672,7 +4696,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 153,
+   "_miss": 154,
    "_pend": null,
    "_annule": false
   },
@@ -4684,7 +4708,7 @@
    "diffuseur": "",
    "statut": "",
    "provisoire": false,
-   "_miss": 153,
+   "_miss": 154,
    "_pend": null,
    "_annule": false
   },

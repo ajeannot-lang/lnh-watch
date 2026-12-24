@@ -933,5 +933,27 @@
   "avant": "",
   "apres": "ven. 14 mai. 20h30",
   "diffuseur": "Handball TV"
+ },
+ {
+  "ts": "2026-12-24T16:26",
+  "comp": "Daikin StarLigue",
+  "type": "nouveau",
+  "id": "dsl/j17/paris/saran",
+  "journee": "J17",
+  "match": "PARIS – SARAN",
+  "avant": "",
+  "apres": "dim. 14 févr. 16h00",
+  "diffuseur": "Handball TV"
+ },
+ {
+  "ts": "2026-12-24T16:26",
+  "comp": "Daikin StarLigue",
+  "type": "nouveau",
+  "id": "dsl/j18/cesson-rennes/saint-raphael",
+  "journee": "J18",
+  "match": "CESSON-RENNES – SAINT-RAPHAËL",
+  "avant": "",
+  "apres": "sam. 20 févr. 19h00",
+  "diffuseur": "Handball TV"
  }
 ]
